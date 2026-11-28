@@ -12,3 +12,4 @@
 - Lesson 10: Terminal & Shell - completed 2026-11-23
 - Lesson 11: Linux for AI - completed 2026-11-25
 - Lesson 12: Debugging & Profiling - completed 2026-11-26
+- Lesson 13: Python for AI Engineering - completed 2026-11-28
